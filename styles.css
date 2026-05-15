@@ -1,5 +1,5 @@
 * {
- 
+
   margin: 0;
   padding: 0;
   box-sizing: border-box;
@@ -8,7 +8,7 @@
 
 body {
 
-  font-family: Arial, sans-serif;
+  font-family: arial, sans-serif;
   color: #111;
   line-height: 1.6;
 
@@ -32,7 +32,7 @@ body {
 .logo {
 
   font-size: 18px;
-  letter-spacing: 3px;
+   letter-spacing: 3px;
 
 }
 
@@ -52,36 +52,34 @@ body {
 
 .nav-links a {
 
- text-decoration: none;
- opacity: gray;
- color: white;
- padding: 10px 12px;
+  text-decoration: none;
+  color: gray;
+  padding: 10px 12px;
 
 }
-
 
 .hero {
 
   position: relative;
-  /* margin-top: 70px */
 
 }
 
-.hero-img {
+.hero img {
 
   width: 100%;
   height: 90vh;
-  object-fit: cover;
+   object-fit: cover;
 
 }
 
 .hero-text {
 
-  position:absolute;
-  inset: 0;
-  display: flex;
-  justify-content: center;
-  align-items: center;
+  position: absolute;
+   inset: 0;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+
 
 }
 
@@ -91,19 +89,16 @@ body {
   font-size: 50px;
   letter-spacing: 5px;
 
+
 }
 
-
-.hero-text span {
+.hero-text span { 
 
   background: rgba(0, 0, 0, 0.8);
   padding: 12px 18px;
   margin-right: 10px;
-  margin-right: 10px;
 
 }
-
-/* container */
 
 .container {
 
@@ -115,7 +110,6 @@ body {
 
 section {
 
-
   padding: 60px 0;
 
 }
@@ -123,17 +117,13 @@ section {
 section h2 {
 
   margin-bottom: 30px;
-  border-bottom: 1px soli#ddd;
-  padding-bottom: 15;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 15px;
   font-size: 28px;
 
 }
 
-
-/* project wii be under grid layout */
-
 .project-grid {
-
 
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -147,7 +137,7 @@ section h2 {
 
 }
 
-.project-card imag {
+.project-card img {
 
   width: 100%;
   display: block;
@@ -156,13 +146,13 @@ section h2 {
 
 .project-card span {
 
-  position: absolute;
-  top: 0;
-  left: 0;
-  background: black;
-  color: white;
-  padding: 10px 15px;
-  font-size: 14px;
+ position: absolute; 
+ top: 0;
+ left: 0;
+ background: black;
+ color: white;
+ padding: 10px 15px;
+ font-size: 14px;
 
 }
 
@@ -177,6 +167,7 @@ section h2 {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 20px;
+
 }
 
 .team-card img {
@@ -184,12 +175,12 @@ section h2 {
   width: 100%;
   filter: grayscale(70%);
 
+
 }
 
-.team-card h3{
+.team-card h3 {
 
   margin-top: 15px;
-
 
 }
 
@@ -206,29 +197,25 @@ section h2 {
   border: none;
   padding: 12px;
   margin-top: 15px;
-
   /* these make our cursor how hand form */
 
   cursor: pointer;
   background: #eee;
   transition: 0.3s;
 
-
 }
-
 
 .team-card button:hover {
 
   background: #ddd;
 
-  
 }
-
 .contact-form {
 
   display: flex;
   flex-direction: column;
   gap: 20px;
+
 }
 
 .contact-form input,
@@ -237,7 +224,6 @@ section h2 {
   padding: 14px;
   border: 1px solid #ccc;
   width: 100%;
-
 
 }
 
@@ -256,9 +242,6 @@ section h2 {
   background: black;
   color: white;
   cursor: pointer;
-
+  
 }
-
-
-
 
